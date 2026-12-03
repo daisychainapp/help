@@ -44,7 +44,9 @@ Available goals include:
 * **Send a basic message** (default): A standard outreach Campaign with no additional goal tracking.
 * **Run a Survey:** Attach Questions to the Campaign so texters can record answers from the Inbox as they work through replies. When selected, click Edit questions to choose which Questions to ask and set their order. Answers appear in a Survey panel alongside each conversation and save directly to the person's profile. See [Questions](https://daisychain.gitbook.io/help/managing-data/questions) for more on setting up Questions and syncing responses to VAN.
 * **ActBlue Contributions:** Drive donations by linking to an ActBlue fundraising page. Requires the [ActBlue integration](../../integrations/actblue.md).
-* **Recruit Mobilize Attendees:** Recruit volunteers to sign up for events on Mobilize. Requires the [Mobilize integration](../../integrations/mobilize.md).
+* **Recruit Mobilize Attendees:** Recruit volunteers to sign up for events on Mobilize. You can link one event, invite people to a time slot through a conversation, or match each person to their closest upcoming event. Requires the [Mobilize integration](../../integrations/mobilize.md). See [Inviting People to Their Closest Event](inviting-people-to-their-closest-event.md) for the closest-event option.
+* **Recruit Solidarity Tech Attendees:** Recruit people for events hosted on Solidarity Tech. You can link one event page, or match each person to their closest upcoming event. Requires the [Solidarity Tech integration](../../integrations/solidarity-tech.md).
+* **Share with a Friend:** Give each person a link that opens a message they can forward to a friend from their own phone, and track who shares. See [Share with a Friend](share-with-a-friend.md).
 
 ## Step Two: Content
 

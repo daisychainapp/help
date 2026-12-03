@@ -10,6 +10,8 @@
   * [Campaign pausing](texting/campaigns/campaign-pausing.md)
   * ["Sending" Status](texting/campaigns/understanding-the-sending-status-in-daisychain.md)
   * [A/B Testing](texting/campaigns/a-b-testing.md)
+  * [Inviting People to Their Closest Event](texting/campaigns/inviting-people-to-their-closest-event.md)
+  * [Share with a Friend](texting/campaigns/share-with-a-friend.md)
 * [Message Statuses](texting/message-statuses.md)
 * [Sending out MMS messages](texting/sending-out-mms-messages.md)
 * [Inbox](texting/inbox.md)
@@ -49,6 +51,7 @@
 * [Mobilize](integrations/mobilize.md)
 * [NGPVAN](integrations/ngpvan.md)
 * [Run](integrations/run.md)
+* [Solidarity Tech](integrations/solidarity-tech.md)
 * [Zapier](integrations/zapier.md)
 * [Daisychain API](integrations/daisychain-api.md)
 
